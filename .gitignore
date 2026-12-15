@@ -1,0 +1,9 @@
+﻿bin/
+obj/
+.vs/
+*.user
+TestResults/
+*.pem
+*.pfx
+# Ban sao git long ben trong
+PMTD_LicenseLab/

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Kéo theo framework Windows Desktop: có sẵn DPAPI (ProtectedData), không cần tải NuGet -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <!-- Nguồn DUY NHẤT nằm trong dự án chính -->
+  <ItemGroup>
+    <Compile Include="..\..\PhanMemThiDua2026\BanQuyen\*.cs" Link="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

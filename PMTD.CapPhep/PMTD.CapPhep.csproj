@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Chỉ dùng cho LicenseAuthority. KHÔNG đưa vào phần mềm ở đơn vị. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PMTD.BanQuyen\PMTD.BanQuyen.csproj" />
+  </ItemGroup>
+</Project>

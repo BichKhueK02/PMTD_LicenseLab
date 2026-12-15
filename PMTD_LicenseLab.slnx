@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LicenseAuthority/LicenseAuthority.csproj" />
+  <Project Path="PMTD.BanQuyen.Tests/PMTD.BanQuyen.Tests.csproj" />
+  <Project Path="PMTD.BanQuyen/PMTD.BanQuyen.csproj" />
+  <Project Path="PMTD.CapPhep/PMTD.CapPhep.csproj" />
+</Solution>

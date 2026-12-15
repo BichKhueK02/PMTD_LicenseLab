@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Công cụ cấp khóa, CHỈ đặt ở máy Chỉ huy. Portable: dữ liệu nằm trong thư mục DuLieu cạnh exe. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>LicenseAuthority.ico</ApplicationIcon>
+    <AssemblyName>LicenseAuthority</AssemblyName>
+    <Product>LicenseAuthority</Product>
+    <AssemblyTitle>License Authority - Phan mem thi dua 2026</AssemblyTitle>
+    <Version>1.0.0.0</Version>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="PMTD.BanQuyen.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Krypton.Toolkit" Version="105.26.4.110" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PMTD.CapPhep\PMTD.CapPhep.csproj" />
+  </ItemGroup>
+</Project>
